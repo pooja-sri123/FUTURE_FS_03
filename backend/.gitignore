@@ -1,0 +1,6 @@
+# .gitignore
+# These files/folders will NOT be uploaded to GitHub
+
+node_modules/
+.env
+package-lock.json

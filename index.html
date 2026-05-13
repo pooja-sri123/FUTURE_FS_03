@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arōma Café – Hyderabad</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- ONE CSS FILE -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── FLOATING WHATSAPP BUTTON ── -->
+  <a href="https://wa.me/919177496257" target="_blank" class="float-whatsapp" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- ── NAVBAR ── -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">Ar<span>ō</span>ma</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact" class="nav-cta">Visit Us</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ── HERO SECTION ── -->
+  <section id="hero">
+    <div class="hero-bg-text">CAFÉ</div>
+    <div class="hero-content fade-in">
+      <div class="hero-tag">Est. 2018 · Hyderabad</div>
+      <h1 class="hero-title">Where Every<br>Cup Tells a<br><em>Story</em></h1>
+      <p class="hero-desc">Arōma is a sanctuary for coffee lovers — where single-origin beans, slow mornings, and thoughtful bites come together in the heart of Hyderabad.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn-primary">Explore Menu</a>
+        <a href="#contact" class="btn-outline">Find Us</a>
+      </div>
+    </div>
+    <div class="hero-visual fade-in fade-delay-2">
+      <div class="hero-img-main">
+        <img src="https://images.unsplash.com/photo-1611564494260-6f21b80af7ea?w=900&q=90&fit=crop" alt="Latte art coffee at Arōma Café" />
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">40+</div><div class="stat-label">Menu Items</div></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><div class="stat-num">6</div><div class="stat-label">Years</div></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><div class="stat-num">4.9</div><div class="stat-label">Rating</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT SECTION ── -->
+  <section id="about">
+    <div class="about-images fade-in">
+      <div class="about-img-1">
+        <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=800&q=90&fit=crop" alt="Arōma Café interior" />
+      </div>
+      <div class="about-img-2">
+        <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=500&q=90&fit=crop" alt="Barista at work" />
+      </div>
+      <div class="about-badge">
+        <div class="about-badge-num">8K+</div>
+        <div class="about-badge-text">Happy<br>Guests</div>
+      </div>
+    </div>
+    <div class="about-content fade-in fade-delay-1">
+      <div class="section-tag">Our Story</div>
+      <h2 class="section-title">A Passion Brewed<br>with <em>Purpose</em></h2>
+      <p class="about-text">Founded in 2018 in the vibrant lanes of Jubilee Hills, Arōma was born from a simple belief — that great coffee, prepared with intention, can change your entire day.</p>
+      <p class="about-text">We source single-origin beans directly from farms in Coorg, Wayanad, and Chikmagalur, roasted fresh every week.</p>
+      <div class="about-features">
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+          <div class="feature-text"><strong>Farm to Cup</strong>Direct-sourced beans from South India's finest estates</div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-wifi"></i></div>
+          <div class="feature-text"><strong>Work-Friendly</strong>High-speed WiFi & cosy corners all day</div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-seedling"></i></div>
+          <div class="feature-text"><strong>Plant Options</strong>Oat, almond & soy milk available</div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-music"></i></div>
+          <div class="feature-text"><strong>Live Sessions</strong>Acoustic performances every Friday</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MENU SECTION ── -->
+  <section id="menu">
+    <div class="section-header fade-in">
+      <div class="section-tag center">Our Menu</div>
+      <h2 class="section-title">Crafted with<br><em>Love & Detail</em></h2>
+      <p class="section-desc">Every item is made fresh daily. Good food and great coffee deserve the highest care.</p>
+    </div>
+    <div class="menu-tabs">
+      <button class="tab-btn active" onclick="filterMenu('all', this)">All</button>
+      <button class="tab-btn" onclick="filterMenu('coffee', this)">Coffee</button>
+      <button class="tab-btn" onclick="filterMenu('food', this)">Food</button>
+      <button class="tab-btn" onclick="filterMenu('cold', this)">Cold Drinks</button>
+    </div>
+    <!-- Menu cards are injected here by menu.js -->
+    <div class="menu-grid" id="menuGrid">
+      <div class="menu-loading">
+        <i class="fas fa-coffee fa-spin"></i>
+        <p>Loading menu...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE SECTION ── -->
+  <section id="experience">
+    <div class="exp-content fade-in">
+      <div class="section-tag">The Arōma Experience</div>
+      <h2 class="section-title">More Than<br>Just <em>Coffee</em></h2>
+      <p class="exp-desc">Step into a space designed for connection, creativity, and calm. Whether you're catching up with a friend or diving into deep work, Arōma is your third place.</p>
+      <ul class="exp-list">
+        <li><i class="fas fa-check-circle"></i> Curated interior with warm lighting and green plants</li>
+        <li><i class="fas fa-check-circle"></i> Indoor & rooftop seating available</li>
+        <li><i class="fas fa-check-circle"></i> Private event & birthday bookings welcomed</li>
+        <li><i class="fas fa-check-circle"></i> Loyalty card – your 10th coffee is on us</li>
+        <li><i class="fas fa-check-circle"></i> Pet-friendly outdoor terrace</li>
+      </ul>
+      <div class="exp-hours">
+        <div>
+          <div class="hours-day">Mon – Fri</div>
+          <div class="hours-time">7:30 AM – 10:00 PM</div>
+        </div>
+        <div>
+          <div class="hours-day">Sat – Sun</div>
+          <div class="hours-time">8:00 AM – 11:00 PM</div>
+        </div>
+      </div>
+    </div>
+    <div class="exp-gallery fade-in fade-delay-2">
+      <div class="exp-gallery-item">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=700&q=90&fit=crop" alt="Café seating" />
+      </div>
+      <div class="exp-gallery-item">
+        <img src="https://images.unsplash.com/photo-1521302200778-33500795e128?w=500&q=90&fit=crop" alt="Coffee preparation" />
+      </div>
+      <div class="exp-gallery-item">
+        <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=500&q=90&fit=crop" alt="Fresh pastries" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS SECTION ── -->
+  <section id="testimonials">
+    <div class="section-header fade-in">
+      <div class="section-tag center">Guest Reviews</div>
+      <h2 class="section-title">Words That Warm<br><em>Our Hearts</em></h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-in">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Arōma is genuinely my favourite spot in Hyderabad. The cold brew here is unlike anything I've had in the city."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">PR</div>
+          <div><div class="author-name">Priya Reddy</div><div class="author-role">Regular Since 2020</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in fade-delay-1">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"The avocado toast and flat white combo is absolutely perfect. I come here every weekend to work — the WiFi is solid."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">AK</div>
+          <div><div class="author-name">Arjun Kapoor</div><div class="author-role">Freelance Designer</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in fade-delay-2">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"We booked the rooftop for our team offsite and it was brilliant. The staff were incredibly warm and the food came out fresh."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">SM</div>
+          <div><div class="author-name">Sneha Mehta</div><div class="author-role">Product Manager</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT SECTION ── -->
+  <section id="contact">
+    <div class="contact-info fade-in">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-title">Come Say<br><em>Hello</em></h2>
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <div class="contact-label">Address</div>
+            <div class="contact-value">12, Road No. 36, Jubilee Hills,<br>Hyderabad – 500033</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">+91 91774 96257</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">hello@aromacafe.in</div>
+          </div>
+        </div>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-google"></i></a>
+        <a href="https://wa.me/919177496257" class="social-link"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form-wrap fade-in fade-delay-1">
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" id="name" placeholder="Priya Sharma" required />
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="+91 91774 96257" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label>Enquiry Type</label>
+          <select id="enquiry">
+            <option>General Enquiry</option>
+            <option>Table Reservation</option>
+            <option>Private Event</option>
+            <option>Corporate Order</option>
+            <option>Feedback</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="message" placeholder="Tell us what you're looking for..." required></textarea>
+        </div>
+        <!-- Success / Error message shown here -->
+        <div class="form-status" id="formStatus"></div>
+        <button type="submit" class="btn-primary">Send Message</button>
+        <a href="https://wa.me/919177496257?text=Hello%20Ar%C5%8Dma%20Caf%C3%A9!" target="_blank" class="whatsapp-btn">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── GOOGLE MAP ── -->
+  <section id="map-section">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.3!2d78.4072!3d17.4319!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb90c8!2sJubilee+Hills%2C+Hyderabad!5e0!3m2!1sen!2sin!4v1"
+      allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      title="Arōma Café on Google Maps">
+    </iframe>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-logo">Ar<span>ō</span>ma</div>
+    <p>© 2026 Arōma Café, Hyderabad. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </footer>
+
+  <!-- ── JAVASCRIPT FILES (order matters!) ── -->
+  
+  
+  
+  
+  <script src="script.js"></script>
+
+</body>
+</html>
